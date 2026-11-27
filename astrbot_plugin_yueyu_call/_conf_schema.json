@@ -1,0 +1,60 @@
+{
+  "port": {
+    "type": "int",
+    "description": "视频通话服务端口",
+    "default": 8787,
+    "hint": "只监听 127.0.0.1，不对外暴露。改了之后重启 AstrBot 生效。"
+  },
+  "model": {
+    "type": "string",
+    "description": "视觉模型",
+    "default": "deepseek-chat",
+    "hint": "必须是能读图的模型。实测 deepseek-chat 可用，deepseek-flash 会返回空。"
+  },
+  "auto_interval": {
+    "type": "int",
+    "description": "自动搭话最小间隔（秒）",
+    "default": 30,
+    "hint": "画面变化明显且距上次说话超过这个秒数，它才会主动开口。调大更安静。"
+  },
+  "auto_threshold": {
+    "type": "float",
+    "description": "画面变化灵敏度",
+    "default": 16.0,
+    "hint": "8x8 灰度平均差值超过这个值算「画面变了」。调小更敏感，容易一直说；调大更迟钝。"
+  },
+  "voice_id": {
+    "type": "string",
+    "description": "音色 ID",
+    "default": "",
+    "hint": "留空则用 moss_tts_cloud provider 里配的音色。"
+  },
+  "idle_flush": {
+    "type": "int",
+    "description": "闲置多久后整理成记忆（秒）",
+    "default": 300,
+    "hint": "通话停手 5 分钟后，把这段对话压成记忆条目写入长期记忆库。点「挂断」会立刻整理。"
+  },
+  "owner_umo": {
+    "type": "string",
+    "description": "记忆归属会话",
+    "default": "aiocqhttp:FriendMessage:你的QQ号",
+    "hint": "通话记忆归到这个会话名下，这样 QQ 私聊能直接想起来。格式 平台:FriendMessage:QQ号。"
+  },
+  "owner_name": {
+    "type": "string",
+    "description": "记忆里的称呼",
+    "default": "月璃"
+  },
+  "save_transcript": {
+    "type": "bool",
+    "description": "是否把通话原文落盘",
+    "default": true,
+    "hint": "存到 E:\\AI\\videocall\\sessions\\ 便于回看，不影响记忆库。"
+  },
+  "system_prompt": {
+    "type": "text",
+    "description": "通话人设（留空用插件内置的月玉人设）",
+    "default": ""
+  }
+}
