@@ -1,0 +1,77 @@
+{
+  "enable": {
+    "description": "总开关。关掉后主动偷看和 look_at_owner 工具都停。",
+    "type": "bool",
+    "default": true
+  },
+  "owner_umo": {
+    "description": "老板的私聊会话 ID（主动消息发到这里）。",
+    "type": "string",
+    "default": "aiocqhttp:FriendMessage:你的QQ号"
+  },
+  "camera_name": {
+    "description": "DirectShow 摄像头名称。",
+    "type": "string",
+    "default": "your-camera-name（用 ffmpeg -list_devices 看自己的摄像头名）"
+  },
+  "ffmpeg_path": {
+    "description": "ffmpeg.exe 路径。",
+    "type": "string",
+    "default": "ffmpeg"
+  },
+  "ollama_url": {
+    "description": "Ollama 地址。",
+    "type": "string",
+    "default": "http://127.0.0.1:11434"
+  },
+  "vl_model": {
+    "description": "看图用的本地模型。qwen3.5 原生多模态，默认直接复用常驻的 qwen3.5:9b。",
+    "type": "string",
+    "default": "qwen3.5:9b"
+  },
+  "cpu_only": {
+    "description": "看图强制走 CPU（仅当 vl_model 换成独立小模型、又不想占显存时开）。默认关。",
+    "type": "bool",
+    "default": false
+  },
+  "unload_after_use": {
+    "description": "看图后立刻卸载模型（仅当 vl_model 不是常驻模型时开，防止占显存）。默认关——对常驻的 qwen3.5 开这个会把主模型挤掉！",
+    "type": "bool",
+    "default": false
+  },
+  "proactive_enable": {
+    "description": "主动偷看开关（定时随机抓一帧、发一句）。",
+    "type": "bool",
+    "default": true
+  },
+  "start_hour": {
+    "description": "允许主动看的小时起点（0-23）。",
+    "type": "int",
+    "default": 0
+  },
+  "end_hour": {
+    "description": "允许主动看的小时终点（0-24，不包含）。24=整天可看。",
+    "type": "int",
+    "default": 24
+  },
+  "interval_min_minutes": {
+    "description": "两次主动偷看的最小间隔（分钟）。",
+    "type": "int",
+    "default": 40
+  },
+  "interval_max_minutes": {
+    "description": "两次主动偷看的最大间隔（分钟）。",
+    "type": "int",
+    "default": 90
+  },
+  "idle_minutes": {
+    "description": "老板最近 N 分钟内说过话就不主动发（别在聊天中途插嘴）。",
+    "type": "int",
+    "default": 5
+  },
+  "describe_timeout": {
+    "description": "看图超时秒数。常驻 qwen3.5 实测 1~2 秒，留足余量即可。",
+    "type": "int",
+    "default": 60
+  }
+}

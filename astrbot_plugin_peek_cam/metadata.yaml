@@ -1,0 +1,5 @@
+name: astrbot_plugin_peek_cam
+desc: 月玉的偷看摄像头插件。本地 VL 模型看一帧（画面不出机器），配合主动聊天在私聊吐槽/关心老板；聊天中可通过 look_at_owner 工具偷看。
+version: v1.1.0
+author: 月璃
+repo: local
