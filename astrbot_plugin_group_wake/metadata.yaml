@@ -1,0 +1,7 @@
+name: astrbot_plugin_group_wake
+desc: 群聊接话闸门。让机器人只在被叫名字 / 被 @ 时回话，其余消息按低概率偶尔插一句，避免群聊刷屏
+short_desc: 降低群聊回复频率（叫名字才回）
+author: 月璃
+version: 1.0.0
+astrbot_version: ">=4.16,<5"
+display_name: 群聊接话闸门
