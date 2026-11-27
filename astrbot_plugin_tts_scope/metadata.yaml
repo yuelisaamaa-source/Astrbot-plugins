@@ -1,0 +1,10 @@
+name: astrbot_plugin_tts_scope
+display_name: TTS作用域
+desc: 私聊必语音，群聊默认闭嘴
+help: 自动按会话类型控制 TTS：私聊开、群聊关
+version: v1.0.0
+author: 月璃
+repo: ""
+support_platforms:
+  - aiocqhttp
+astrbot_version: ">=4.13.0"
