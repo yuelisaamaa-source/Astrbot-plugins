@@ -47,7 +47,7 @@
 
 ## 记忆来源
 
-插件自动选择 AstrBot 内置知识库（`data/knowledge_base/` 下 `doc.db` 条目最多的那个），读取格式约定为 `memory: <内容>` 行 + metadata 中 `owner_user_id` / `importance` / `domain` 字段——与 [astrbot_plugin_memory_split](../../)（长记忆拆分为原子事实）产出的格式一致。没有这些字段时对应部分会静默留空，不影响其余功能。
+插件自动选择 AstrBot 内置知识库（`data/knowledge_base/` 下 `doc.db` 条目最多的那个），读取格式约定为 `memory: <内容>` 行 + metadata 中 `owner_user_id` / `importance` / `domain` 字段——与 astrbot_plugin_memory_split（长记忆拆分为原子事实）产出的格式一致。没有这些字段时对应部分会静默留空，不影响其余功能。
 
 ## 安装
 

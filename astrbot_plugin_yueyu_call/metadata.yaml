@@ -4,7 +4,7 @@ version: "2.1.1"
 desc: 本地网页版视频通话：摄像头实时看、语音对话、自动搭话
 help: 启用后自动在 127.0.0.1:8787 起服务，QQ 里发「视频通话」拿入口
 author: 月璃
-repo: ""
+repo: "https://github.com/yuelisaamaa-source/astrbot_plugin_yueyu_call"
 tags:
   - 视频通话
   - 语音

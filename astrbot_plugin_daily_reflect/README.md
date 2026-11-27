@@ -7,7 +7,7 @@
 1. **全天记录**：监听指定会话的消息，按天落到 jsonl（只留原文，不做摘要）
 2. **定时复盘**：每天固定时间读当天 jsonl，交给模型压成 `{summary, mood, my_mood, energy, focus, facts, todos, closed}`
 3. **写回记忆**：总结写进 `events` 域、稳定事实写进 `facts` 域；`todos` 并入 `open_loops.json` 供主动消息插件引用，`closed` 里明确解决的事自动划掉
-4. **写心境**：`my_mood / energy / focus` 落到 `mood.json`，配合 [astrbot_plugin_self_model](../astrbot_plugin_self_model/) 注入「此刻的我」
+4. **写心境**：`my_mood / energy / focus` 落到 `mood.json`，配合 [astrbot_plugin_self_model](https://github.com/yuelisaamaa-source/astrbot_plugin_self_model) 注入「此刻的我」
 
 ## 命令
 

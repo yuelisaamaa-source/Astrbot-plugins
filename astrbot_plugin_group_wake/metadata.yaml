@@ -5,3 +5,4 @@ author: 月璃
 version: 1.0.0
 astrbot_version: ">=4.16,<5"
 display_name: 群聊接话闸门
+repo: "https://github.com/yuelisaamaa-source/astrbot_plugin_group_wake"
